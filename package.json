@@ -1,0 +1,16 @@
+{
+  "name": "aba-pay-bridge",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "POC: forward Telegram group messages from ABA's notification bot to an external webhook",
+  "scripts": {
+    "start": "node src/index.js",
+    "receiver": "node tools/webhook-receiver.js",
+    "selftest": "node tools/selftest.js",
+    "check": "node tools/check.js"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
