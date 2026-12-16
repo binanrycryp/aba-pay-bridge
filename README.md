@@ -23,7 +23,7 @@ Already created and git-ignored; see `.env.example` for the template.
 | Key | Meaning |
 | --- | --- |
 | `TELEGRAM_BOT_TOKEN` | Token from @BotFather |
-| `ALLOWED_CHAT_IDS` | Comma-separated chat ids to accept, e.g. `-5442659881`. Empty = accept all |
+| `ALLOWED_CHAT_IDS` | Comma-separated chat ids to accept, e.g. `-xxxxxxxxxx`. Empty = accept all |
 | `WEBHOOK_URL` | Target endpoint. Empty = log only |
 | `WEBHOOK_SECRET` | Optional; sent as `X-Bridge-Secret` so the receiver can verify the call |
 | `POLL_TIMEOUT_SECONDS` | Long-poll timeout (default 25) |
