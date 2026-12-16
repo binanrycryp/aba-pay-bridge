@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://mengleap.pkay.fun">
+  <a href="https://cloudflare.com">
     <picture>
       <source srcset="github/aba-pay-bridge-lg.png" media="(prefers-color-scheme: dark)">
       <source srcset="github/logo.png" media="(prefers-color-scheme: light)">
